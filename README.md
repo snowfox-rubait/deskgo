@@ -29,3 +29,15 @@ Consolidated 2026-12-15/17 from rubait's Obsidian Vault
 (`mdFiles/DeskGo/`): concept doc moved there, companion sections extracted,
 analysis written 2026-12-17. This repo is private while the concept is
 parked; the long-term intent is an open-source release.
+
+## Status
+
+Concept phase, halted at Phase 1 (software prototype on existing hardware).
+No ARM dev board yet, no latency measurements claimed — see
+[analysis.md](analysis.md) for the conditional verdict and the Phase 1
+measurement plan. Streaming layer: adopt Sunshine/Moonlight, build only
+the hardware.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

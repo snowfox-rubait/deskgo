@@ -61,7 +61,7 @@ only needed for hardware questions.
    decode time during a stream at 720p60 and 1080p60, H.264 forced.
 2. Repeat with the phone close to the router on 5 GHz, Tailscale paused
    at home so the path stays direct LAN (already verified direct:
-   `192.168.1.197` active, 2026-12-15).
+   the LAN address active, 2026-12-15).
 3. Log per-stage numbers into a latency budget table (capture / encode /
    network / decode / display) — estimates labelled as estimates until a
    stage is actually measured.
